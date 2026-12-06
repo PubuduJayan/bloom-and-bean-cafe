@@ -1,0 +1,32 @@
+Browser: Chrome/158.0.8127.37
+PASS index: load, images and responsive layouts at 360/390/768/1440
+PASS about: load, images and responsive layouts at 360/390/768/1440
+PASS menu: load, images and responsive layouts at 360/390/768/1440
+PASS gallery: load, images and responsive layouts at 360/390/768/1440
+PASS contact: load, images and responsive layouts at 360/390/768/1440
+PASS checkout: load, images and responsive layouts at 360/390/768/1440
+PASS all 36 header navigation combinations
+PASS mobile navigation opens/closes and updates aria-expanded
+PASS category counts and active states
+PASS add, reload, increment, remove, empty cart and AED totals
+PASS corrupted and invalid storage; valid entries survive mixed data
+PASS maximum 99 per product enforced when adding and incrementing
+PASS dinein: required active fields, correct fee and successful payment
+PASS takeaway: required active fields, correct fee and successful payment
+PASS delivery: required active fields, correct fee and successful payment
+PASS invalid names and meaningless addresses rejected; Unicode names accepted
+PASS tampered order mode, payment scenario and select options are revalidated
+PASS decline retains cart and unlocks controls for retry
+PASS duplicate clicks/events and cart changes generate exactly one confirmation
+PASS contact rejects blank, malformed email, short and whitespace messages
+PASS contact: JavaScript disabled keeps controls disabled and prevents GET/POST
+PASS checkout: JavaScript disabled keeps controls disabled and prevents GET/POST
+PASS failed module loading also leaves forms safely disabled
+PASS storage getItem failure: in-memory cart, warning and successful payment
+PASS storage setItem failure: in-memory cart, warning and successful payment
+PASS write failure during confirmation is caught and clears fallback cart
+PASS rapid add feedback resets
+PASS no uncaught JavaScript exceptions
+
+28 regression groups passed. 24 page/viewport combinations checked.
+Full accessibility/Lighthouse and non-Chromium browsers are not covered by this regression runner.
