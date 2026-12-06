@@ -1,0 +1,112 @@
+Browser: Chrome/158.0.8127.37
+Collected keyboard, labels and layout: index
+Collected keyboard, labels and layout: about
+Collected keyboard, labels and layout: menu
+Collected keyboard, labels and layout: gallery
+Collected keyboard, labels and layout: contact
+Collected keyboard, labels and layout: checkout
+{
+  "keyboard": {
+    "index": {
+      "stops": 14,
+      "focusFailures": 0,
+      "obscured": 0
+    },
+    "about": {
+      "stops": 11,
+      "focusFailures": 0,
+      "obscured": 0
+    },
+    "menu": {
+      "stops": 33,
+      "focusFailures": 0,
+      "obscured": 0
+    },
+    "gallery": {
+      "stops": 11,
+      "focusFailures": 0,
+      "obscured": 0
+    },
+    "contact": {
+      "stops": 15,
+      "focusFailures": 0,
+      "obscured": 0
+    },
+    "checkout": {
+      "stops": 21,
+      "focusFailures": 0,
+      "obscured": 0
+    }
+  },
+  "interactions": [
+    {
+      "test": "skip-link-enter",
+      "hash": "#main",
+      "active": ""
+    },
+    {
+      "test": "skip-link-next-tab",
+      "text": "Explore our menu →",
+      "insideMain": true
+    },
+    {
+      "test": "mobile-nav-enter",
+      "expanded": "true"
+    },
+    {
+      "test": "mobile-nav-first-link",
+      "text": "Home",
+      "href": "index.html",
+      "focus": true
+    },
+    {
+      "test": "mobile-nav-shift-tab",
+      "active": "nav-toggle"
+    },
+    {
+      "test": "mobile-nav-close-enter",
+      "expanded": "false"
+    },
+    {
+      "test": "keyboard-menu-filter",
+      "count": 1,
+      "pressed": "true"
+    },
+    {
+      "test": "keyboard-add-cart",
+      "badge": "4"
+    },
+    {
+      "test": "keyboard-contact-submit",
+      "feedback": "Demo validation passed. No enquiry was sent or stored.",
+      "query": ""
+    },
+    {
+      "test": "keyboard-checkout-submit",
+      "feedback": "Simulated payment successful. Demo order DEMO-MWUBPAS0 confirmed. No real payment, order fulfilment or delivery took place. No personal or card data was transmitted.",
+      "query": ""
+    },
+    {
+      "test": "keyboard-order-radio-arrow",
+      "selected": "delivery",
+      "deliveryShown": true
+    },
+    {
+      "test": "keyboard-delivery-select-arrow",
+      "value": "Business Bay"
+    },
+    {
+      "test": "keyboard-quantity-focus-after-update",
+      "activeTag": "BUTTON",
+      "activeId": "",
+      "total": "AED 66.00"
+    },
+    {
+      "test": "keyboard-last-removal-focus",
+      "activeTag": "H2",
+      "activeId": "cart-heading",
+      "total": "AED 0.00"
+    }
+  ],
+  "screenshots": 9
+}

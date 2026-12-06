@@ -1,0 +1,103 @@
+{
+  "assessment": "Final Version 1 accessibility and quality fixes",
+  "timezone": "America/Los_Angeles",
+  "method": "Chrome Page.captureScreenshot; replace only views with visible form-border changes; retain original captures otherwise",
+  "screenshots": [
+    {
+      "file": "docs/screenshots/home-desktop.png",
+      "page": "/index.html",
+      "width": 1440,
+      "height": 1000,
+      "scrollY": 0,
+      "capturedAt": "2026-11-24T06:22:38.936Z",
+      "sha256": "4a5208523cd3456a7557aa3e8897661266b6f4d43d88fea2cf595bc5c9bd73a7",
+      "actualPngWidth": 1440,
+      "actualPngHeight": 1000,
+      "retainedFromEarlierAssessment": true
+    },
+    {
+      "file": "docs/screenshots/home-mobile.png",
+      "page": "/index.html",
+      "width": 390,
+      "height": 844,
+      "scrollY": 0,
+      "capturedAt": "2026-11-24T06:22:39.225Z",
+      "sha256": "3631857073923a357f3a3b9a4bcf789bc5119f83899a06862cfb401c01411ff7",
+      "actualPngWidth": 390,
+      "actualPngHeight": 844,
+      "retainedFromEarlierAssessment": true
+    },
+    {
+      "file": "docs/screenshots/menu-desktop.png",
+      "page": "/menu.html",
+      "width": 1440,
+      "height": 1100,
+      "scrollY": 604,
+      "capturedAt": "2026-11-24T06:22:39.806Z",
+      "sha256": "9c0428acc48ec2e9d15ede86e61086ec00f236a8f523cd52c5f20552e08afe00",
+      "actualPngWidth": 1440,
+      "actualPngHeight": 1100,
+      "retainedFromEarlierAssessment": true
+    },
+    {
+      "file": "docs/screenshots/gallery-desktop.png",
+      "page": "/gallery.html",
+      "width": 1440,
+      "height": 1100,
+      "scrollY": 412,
+      "capturedAt": "2026-11-24T06:22:40.524Z",
+      "sha256": "8a88b0e93ee58b58cc738767efffa8ae23fa0c433822425b39805b4006ea6090",
+      "actualPngWidth": 1440,
+      "actualPngHeight": 1100,
+      "retainedFromEarlierAssessment": true
+    },
+    {
+      "file": "docs/screenshots/contact-form.png",
+      "page": "/contact.html",
+      "width": 1440,
+      "height": 1000,
+      "scrollY": 540,
+      "capturedAt": "2026-11-24T06:38:09.042Z",
+      "sha256": "59ab41e4c8562cb02a864e678a87aae25c4b5d9a0efbbd0d189c40ab6fe8ceff"
+    },
+    {
+      "file": "docs/screenshots/checkout-delivery.png",
+      "page": "/checkout.html",
+      "width": 1440,
+      "height": 1200,
+      "scrollY": 441,
+      "capturedAt": "2026-11-24T06:38:09.411Z",
+      "sha256": "d02597b7fb75dc22e5caf4375ced6d279ca086b77f3567070baec20f21647d6a"
+    },
+    {
+      "file": "docs/screenshots/checkout-mobile.png",
+      "page": "/checkout.html",
+      "width": 390,
+      "height": 844,
+      "scrollY": 371,
+      "capturedAt": "2026-11-24T06:38:09.685Z",
+      "sha256": "9672d4b61e3b5a58e9e6b0874f7034199bb33ee2aeb059463a9970ae8d725ab9"
+    },
+    {
+      "file": "docs/screenshots/checkout-mobile-cart.png",
+      "page": "/checkout.html",
+      "width": 390,
+      "height": 844,
+      "scrollY": 1698,
+      "capturedAt": "2026-11-24T06:22:41.800Z",
+      "sha256": "2aef6d6acfd264ac3f69a921f81731ae37f27e132f24de8913aa6a81f17837f3",
+      "actualPngWidth": 390,
+      "actualPngHeight": 844,
+      "retainedFromEarlierAssessment": true
+    },
+    {
+      "file": "docs/screenshots/contact-keyboard-focus.png",
+      "page": "/contact.html",
+      "width": 390,
+      "height": 844,
+      "scrollY": 870,
+      "capturedAt": "2026-11-24T06:38:10.166Z",
+      "sha256": "60b35c662e939aba9a7276a4575b03aa3b7a3c9642f25d5aa53d8cd891ea622e"
+    }
+  ]
+}
